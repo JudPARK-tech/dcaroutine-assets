@@ -1,0 +1,16 @@
+{
+ "title": "TYPO3 CMS·Rejetto HTTP File Server (HFS) 실제 악용 취약점 등 13건 정리 | 보안 브리핑 12월 1일(화)",
+ "url": "https://securoutine.blogspot.com/2026/12/typo3-cmsrejetto-http-file-server-hfs.html",
+ "llm_model": "gemini-flash-lite-latest",
+ "labels": [
+  "보안브리핑",
+  "보안취약점",
+  "CVE",
+  "KISA보안공지",
+  "CISA KEV",
+  "TYPO3",
+  "Rejetto",
+  "SolarWinds"
+ ],
+ "published_at": "2026-12-01T09:06+09:00"
+}
