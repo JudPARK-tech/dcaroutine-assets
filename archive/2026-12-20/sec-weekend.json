@@ -1,0 +1,22 @@
+{
+ "style": {
+  "history": 3,
+  "warnings": [],
+  "cliches": {},
+  "opener": "2026년 12월 21일부터 12월 27일까지 조치 기한이 도래하는 보안 취약점은 총 11건입니다."
+ },
+ "title": "다음 주 보안 패치 캘린더: CISA 조치 기한 11건 | 12월 4주차(12/21~12/27)",
+ "url": "https://securoutine.blogspot.com/2026/12/cisa-11-12-412211227.html",
+ "llm_model": "gemini-flash-latest",
+ "labels": [
+  "보안캘린더",
+  "보안패치",
+  "CISA KEV",
+  "패치화요일",
+  "F5",
+  "Palo Alto Networks",
+  "Mitel",
+  "Meta Platforms"
+ ],
+ "published_at": "2026-12-20T09:21+09:00"
+}

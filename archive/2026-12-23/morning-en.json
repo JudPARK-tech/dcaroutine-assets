@@ -1,0 +1,25 @@
+{
+ "title": "Wall Street Close & KOSPI Outlook (Dec 23, 2026): What US Markets Mean for Korea Today",
+ "url": "https://kospi-daily.blogspot.com/2026/12/wall-street-close-kospi-outlook-dec-23.html",
+ "llm_model": "gemini-flash-lite-latest",
+ "labels": [
+  "Wall Street",
+  "Stock Market Today",
+  "KOSPI",
+  "Korea Stock Market",
+  "Nasdaq",
+  "S&P 500",
+  "Semiconductors",
+  "USD KRW"
+ ],
+ "published_at": "2026-12-23T06:50+09:00",
+ "style": {
+  "history": 5,
+  "warnings": [],
+  "cliches": {
+   "sentiment": 1,
+   "cautious": 1
+  },
+  "opener": "The Philadelphia Semiconductor Index tumbled 4.57% overnight while heavyweights Samsung Electronics and SK Hynix faced s"
+ }
+}

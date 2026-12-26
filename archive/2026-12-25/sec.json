@@ -1,0 +1,20 @@
+{
+ "style": {
+  "history": 5,
+  "warnings": [
+   "최근 글과 같은 문장 2개: 한국인터넷진흥원(KISA) 보호나라에 올라온 보안공지입니다. / 제목을 누르면 원문으로 이동합니다."
+  ],
+  "cliches": {},
+  "opener": "이번 집계 구간에 새로 CISA KEV에 등록된 항목은 없으며, KISA 보안공지 2건과 NVD 치명적 CVE 10건이 확인되었습니다."
+ },
+ "title": "ServiceNow AI Platform·Argo CD 보안 업데이트 등 12개 항목 정리 | 보안 브리핑 12월 25일(금)",
+ "url": "https://securoutine.blogspot.com/2026/12/servicenow-ai-platformargo-cd-12-12-25.html",
+ "llm_model": "gemini-flash-latest",
+ "labels": [
+  "보안브리핑",
+  "보안취약점",
+  "CVE",
+  "KISA보안공지"
+ ],
+ "published_at": "2026-12-25T08:21+09:00"
+}
