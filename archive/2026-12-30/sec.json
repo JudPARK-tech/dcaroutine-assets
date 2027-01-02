@@ -1,0 +1,22 @@
+{
+ "style": {
+  "history": 5,
+  "warnings": [
+   "최근 글과 같은 문장 7개: 미국 CISA가 실제 공격에 쓰인 사실을 확인해 목록(KEV)에 올린 취 / 해당 제품을 쓰고 있다면 가장 먼저 조치하세요. / 각 항목의 '기한'은 미국 연방기관 의무 기한과 일반 권고를 나눠 적었습"
+  ],
+  "cliches": {},
+  "opener": "미국 CISA가 실제 공격에 악용 중인 Nu.Validator 및 GLPI 관련 취약점을 포함한 신규 CISA KEV 4건을 등록했습니다."
+ },
+ "title": "Validator Nu.Validator·pluginsGLPI GenericObject 실제 악용 확인 등 16개 항목 | 보안 브리핑 12월 30일(수)",
+ "url": "https://securoutine.blogspot.com/2026/12/validator-nuvalidatorpluginsglpi.html",
+ "llm_model": "gemini-flash-latest",
+ "labels": [
+  "보안브리핑",
+  "보안취약점",
+  "CVE",
+  "KISA보안공지",
+  "CISA KEV",
+  "MongoDB"
+ ],
+ "published_at": "2026-12-30T08:21+09:00"
+}

@@ -1,0 +1,20 @@
+{
+ "style": {
+  "history": 5,
+  "warnings": [],
+  "cliches": {},
+  "opener": "이번 주에는 미국 사이버안보태세국(CISA)의 취약점 목록(KEV)에 16건이 새로 등록되었고, 한국인터넷진흥원(KISA) 보안공지는 8건, 미국 국립표준기술원(NVD)의 치명적(Critical) 등급 취약점은 51"
+ },
+ "title": "이번 주 실제 악용 취약점 16건 총정리(GLPI·SonicWall SMA1000 Appliances 등) | 주간 보안 결산 12월 5주차(12/28~1/1)",
+ "url": "https://securoutine.blogspot.com/2027/01/16-glpisonicwall-sma1000-appliances-12.html",
+ "llm_model": "gemini-flash-lite-latest",
+ "labels": [
+  "주간보안결산",
+  "보안취약점",
+  "CISA KEV",
+  "EPSS",
+  "SonicWall",
+  "VMware"
+ ],
+ "published_at": "2027-01-02T09:21+09:00"
+}

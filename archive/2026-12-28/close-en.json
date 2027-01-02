@@ -1,0 +1,28 @@
+{
+ "title": "KOSPI Today (Dec 28, 2026): Closes Down 2.05% at 5,139.09, Institutions Net Buy KRW 1,702 Billion",
+ "url": "https://kospi-daily.blogspot.com/2026/12/kospi-today-dec-28-2026-closes-down-205.html",
+ "llm_model": "gemini-flash-lite-latest",
+ "labels": [
+  "KOSPI",
+  "KOSDAQ",
+  "Korea Stock Market",
+  "Market Close",
+  "Korean Stocks",
+  "Foreign Investors",
+  "Samsung Electronics",
+  "SK hynix",
+  "USD KRW"
+ ],
+ "published_at": "2026-12-28T16:14+09:00",
+ "style": {
+  "history": 5,
+  "warnings": [
+   "최근 글과 같은 문장 2개: Sector groups and ranking: Naver Finance / Direction only, as of Dec 28 16:14 KST ("
+  ],
+  "cliches": {
+   "sentiment": 1,
+   "amid": 1
+  },
+  "opener": "Semiconductor heavyweights Samsung Electronics and SK hynix suffered sharp declines amid US semiconductor regulation con"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "style": {
+  "history": 4,
+  "warnings": [],
+  "cliches": {},
+  "opener": "2026년 12월 21일부터 12월 25일까지 CISA KEV 목록에 6건의 취약점이 새로 등록되었습니다."
+ },
+ "title": "이번 주 실제 악용 취약점 6건 총정리(Six Apart Movable Type·ServiceNow AI Platform 등) | 주간 보안 결산 12월 4주차(12/21~12/25)",
+ "url": "https://securoutine.blogspot.com/2026/12/6-six-apart-movable-typeservicenow-ai.html",
+ "llm_model": "gemini-flash-lite-latest",
+ "labels": [
+  "주간보안결산",
+  "보안취약점",
+  "CISA KEV",
+  "EPSS",
+  "ServiceNow",
+  "Apple",
+  "Quantum"
+ ],
+ "published_at": "2026-12-26T09:21+09:00"
+}

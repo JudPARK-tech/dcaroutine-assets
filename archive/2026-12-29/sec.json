@@ -1,0 +1,21 @@
+{
+ "style": {
+  "history": 5,
+  "warnings": [
+   "최근 글과 같은 문장 5개: 미국 CISA가 실제 공격에 쓰인 사실을 확인해 목록(KEV)에 올린 취 / 해당 제품을 쓰고 있다면 가장 먼저 조치하세요. / 각 항목의 '기한'은 미국 연방기관 의무 기한과 일반 권고를 나눠 적었습"
+  ],
+  "cliches": {},
+  "opener": "미국 사이버보안및인프라보안국(CISA)에서 실제 악용이 확인된 신규 취약점 3건을 긴급 등록했습니다."
+ },
+ "title": "SonicWall SMA1000 Appliances·Six Apart Movable Type 실제 악용 확인 등 6개 항목 | 보안 브리핑 12월 29일(화)",
+ "url": "https://securoutine.blogspot.com/2026/12/sonicwall-sma1000-appliancessix-apart.html",
+ "llm_model": "gemini-flash-lite-latest",
+ "labels": [
+  "보안브리핑",
+  "보안취약점",
+  "CVE",
+  "CISA KEV",
+  "SonicWall"
+ ],
+ "published_at": "2026-12-29T08:21+09:00"
+}

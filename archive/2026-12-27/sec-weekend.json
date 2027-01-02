@@ -1,0 +1,21 @@
+{
+ "style": {
+  "history": 4,
+  "warnings": [],
+  "cliches": {},
+  "opener": "2026년 12월 28일부터 2027년 1월 3일까지 Google, Adobe, Grafana, Liferay, Acronis 제품에 대한 보안 조치 기한이 집중되어 있습니다."
+ },
+ "title": "다음 주 보안 패치 캘린더: CISA 조치 기한 6건 | 12월 5주차(12/28~1/3)",
+ "url": "https://securoutine.blogspot.com/2026/12/cisa-6-12-5122813.html",
+ "llm_model": "gemini-flash-lite-latest",
+ "labels": [
+  "보안캘린더",
+  "보안패치",
+  "CISA KEV",
+  "패치화요일",
+  "Google",
+  "Adobe",
+  "Grafana"
+ ],
+ "published_at": "2026-12-27T09:21+09:00"
+}

@@ -1,0 +1,25 @@
+{
+ "title": "Korea Stocks Week Ahead (Dec 21–25): What to Watch for KOSPI",
+ "url": "https://kospi-daily.blogspot.com/2026/12/korea-stocks-week-ahead-dec-2125-what.html",
+ "llm_model": "gemini-flash-latest",
+ "labels": [
+  "Week Ahead",
+  "KOSPI",
+  "Korea Stock Market",
+  "Stock Market Outlook",
+  "Economic Calendar",
+  "Foreign Investors"
+ ],
+ "published_at": "2026-12-20T21:12+09:00",
+ "style": {
+  "history": 5,
+  "warnings": [
+   "최근 글과 같은 문장 1개: Foreign Flows: Will They Continue?",
+   "FAQ 질문 반복 1개: Foreign Flows: Will They Continue?"
+  ],
+  "cliches": {
+   "momentum": 1
+  },
+  "opener": "Global semiconductor benchmarks rocketed double digits over the past five sessions, but Seoul faced a starkly different "
+ }
+}

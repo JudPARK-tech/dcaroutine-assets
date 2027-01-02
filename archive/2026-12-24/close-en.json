@@ -1,0 +1,25 @@
+{
+ "title": "KOSPI Today (Dec 24, 2026): Korea Stock Market Close, Foreign Flows & Top Movers",
+ "url": "https://kospi-daily.blogspot.com/2026/12/kospi-today-dec-24-2026-korea-stock.html",
+ "llm_model": "gemini-flash-lite-latest",
+ "labels": [
+  "KOSPI",
+  "KOSDAQ",
+  "Korea Stock Market",
+  "Market Close",
+  "Korean Stocks",
+  "Foreign Investors",
+  "Samsung Electronics",
+  "SK hynix",
+  "USD KRW"
+ ],
+ "published_at": "2026-12-24T16:14+09:00",
+ "style": {
+  "history": 5,
+  "warnings": [
+   "최근 글과 같은 문장 2개: Sector groups and ranking: Naver Finance / Direction only, as of Dec 24 16:14 KST ("
+  ],
+  "cliches": {},
+  "opener": "In contrast, the KOSDAQ lost ground, slipping 0.45% to end the session at 737.23."
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "title": "KOSPI Today (Dec 23, 2026): Korea Stock Market Close, Foreign Flows & Top Movers",
+ "url": "https://kospi-daily.blogspot.com/2026/12/kospi-today-dec-23-2026-korea-stock.html",
+ "llm_model": "gemini-flash-lite-latest",
+ "labels": [
+  "KOSPI",
+  "KOSDAQ",
+  "Korea Stock Market",
+  "Market Close",
+  "Korean Stocks",
+  "Foreign Investors",
+  "Samsung Electronics",
+  "SK hynix",
+  "USD KRW"
+ ],
+ "published_at": "2026-12-23T20:13+09:00",
+ "style": {
+  "history": 5,
+  "warnings": [
+   "최근 글과 같은 문장 2개: Sector groups and ranking: Naver Finance / Direction only, as of Dec 23 20:01 KST ("
+  ],
+  "cliches": {},
+  "opener": "Institution-led buying lifted the KOSPI 0.97% to 5,223.44 on December 23, 2026, even as the KOSDAQ slipped 0.50% to fini"
+ }
+}
